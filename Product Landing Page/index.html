@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Express - Premium Computer Parts & Custom Builds | Baguio City</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">💻</div>
+                <span>PC Express</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    🛒 Cart <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <a href="#contact" class="quote-btn">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-overlay" id="cartOverlay"></div>
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Shopping Cart (<span id="cartCount">0</span>)</h2>
+                <button class="close-btn" id="closeCartBtn">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <div class="empty-cart">
+                    <p>Your cart is empty</p>
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span class="total-price" id="cartTotal">₱0</span>
+                </div>
+                <button class="proceed-btn" id="proceedBtn">Proceed to Inquiry</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="location-badge">📍 Based in Baguio City, Philippines</div>
+                <h1>Premium Performance, <br><span class="purple-text">Built in the Clouds.</span></h1>
+                <p>Your destination for high-end custom gaming PCs, professional workstations, and the latest computer peripherals in the Summer Capital.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Explore Products →</a>
+                    <a href="#contact" class="btn btn-secondary">Request Custom Build</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <h2>Shop by Category</h2>
+            <p>Everything you need to build your dream rig.</p>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <span class="category-icon">⚙️</span>
+                    <h3>Custom Builds</h3>
+                    <p>Pre-configured or fully custom PCs</p>
+                </div>
+                <div class="category-card">
+                    <span class="category-icon">⚡</span>
+                    <h3>Components</h3>
+                    <p>CPUs, GPUs, RAM, storage & more</p>
+                </div>
+                <div class="category-card">
+                    <span class="category-icon">⌨️</span>
+                    <h3>Peripherals</h3>
+                    <p>Keyboards, mice, monitors</p>
+                </div>
+                <div class="category-card">
+                    <span class="category-icon">🎧</span>
+                    <h3>Accessories</h3>
+                    <p>Headsets, cables, cooling</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Signature Builds</h2>
+            <p>Our master-crafted systems designed for uncompromising performance.</p>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <p>Join hundreds of satisfied gamers and professionals.</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Absolutely outstanding service! My custom build exceeded all expectations. The team in Baguio really knows their stuff!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=John" alt="John">
+                        <div>
+                            <strong>John Reyes</strong>
+                            <span>Gaming Enthusiast</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Professional grade components with competitive pricing. The workstation they built for my studio is a game-changer!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Maria" alt="Maria">
+                        <div>
+                            <strong>Maria Santos</strong>
+                            <span>Content Creator</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Great support before and after purchase. Highly recommend PC Express for anyone in Northern Luzon!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Alex" alt="Alex">
+                        <div>
+                            <strong>Alex Delos Santos</strong>
+                            <span>Professional Streamer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Why Choose PC Express?</h2>
+            <p>Proudly serving Baguio City with premium computer hardware and expert service</p>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">📍</div>
+                    <h3>Baguio Local</h3>
+                    <p>Visit us in the heart of Baguio City for physical tests and pickups.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">✓</div>
+                    <h3>Authentic Parts</h3>
+                    <p>We only source from official distributors with full manufacturer warranty.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">⚡</div>
+                    <h3>Expert Assembly</h3>
+                    <p>Each build undergoes rigorous 24-hour stress testing before delivery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2>Get in Touch</h2>
+            <p>Have questions or need a custom quote? We're here to help!</p>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" required placeholder="Tell us about your build or inquiry..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" id="submitBtn">Send Inquiry</button>
+            </form>
+            <div class="success-message" id="successMessage" style="display: none;">
+                <h3>✓ Message Sent!</h3>
+                <p>We'll get back to you shortly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <div class="logo-icon">💻</div>
+                    <span>PC Express</span>
+                </div>
+                <p>The premier destination for enthusiasts and professionals in Northern Luzon. Elevating your digital experience one build at a time.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li>📍 Baguio City, Philippines</li>
+                    <li>📧 info@pcexpress.ph</li>
+                    <li>📱 +63 912 345 6789</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">📷</a>
+                    <a href="#" class="social-icon">𝕏</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PC Express Baguio. All rights reserved. | <a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+            <p>Class Project - Baguio City, Philippines</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
